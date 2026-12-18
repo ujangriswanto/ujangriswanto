@@ -1,0 +1,62 @@
+:root {
+  color-scheme: dark;
+  --color-navy-950: #081525;
+  --color-navy-900: #0d1b2a;
+  --color-navy-800: #142b42;
+  --color-blue-700: #155e9a;
+  --color-blue-600: #1976b9;
+  --color-blue-500: #268fd0;
+  --color-blue-300: #78bdeb;
+  --color-cyan-400: #42c6d9;
+  --color-slate-50: #f5f8fc;
+  --color-slate-100: #eaf0f6;
+  --color-slate-300: #c4d0dc;
+  --color-slate-500: #647789;
+  --color-slate-700: #34495e;
+  --color-white: #ffffff;
+
+  --color-background: var(--color-navy-950);
+  --color-surface: var(--color-navy-900);
+  --color-panel: var(--color-navy-800);
+  --color-text: var(--color-slate-50);
+  --color-muted: var(--color-slate-300);
+  --color-subtle: #9bacbd;
+  --color-border: #2b4056;
+  --color-accent: var(--color-blue-300);
+  --color-accent-strong: var(--color-cyan-400);
+  --color-primary: var(--color-blue-600);
+  --color-primary-hover: var(--color-blue-700);
+  --color-primary-text: var(--color-white);
+  --color-chip: rgba(120, 189, 235, 0.1);
+  --color-header: rgba(8, 21, 37, 0.88);
+  --color-focus: var(--color-cyan-400);
+
+  --font-sans: Inter, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --content-width: 1160px;
+  --page-gutter: clamp(20px, 5vw, 72px);
+  --radius-small: 10px;
+  --radius-medium: 16px;
+  --radius-large: 24px;
+  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.16);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-background: var(--color-slate-50);
+  --color-surface: var(--color-white);
+  --color-panel: var(--color-slate-100);
+  --color-text: var(--color-navy-950);
+  --color-muted: var(--color-slate-700);
+  --color-subtle: var(--color-slate-500);
+  --color-border: var(--color-slate-300);
+  --color-accent: var(--color-blue-700);
+  --color-accent-strong: #087c91;
+  --color-primary: var(--color-blue-700);
+  --color-primary-hover: #104c7d;
+  --color-primary-text: var(--color-white);
+  --color-chip: rgba(21, 94, 154, 0.08);
+  --color-header: rgba(245, 248, 252, 0.92);
+  --color-focus: var(--color-blue-700);
+  --shadow-card: 0 18px 48px rgba(18, 45, 70, 0.08);
+}

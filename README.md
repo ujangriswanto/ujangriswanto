@@ -9,6 +9,36 @@ ujangriswanto/ujangriswanto is a ✨ special ✨ repository because its `README.
 You can click the Preview link to take a look at your changes.
 --->
 
+## Portfolio website
+
+The portfolio is built with React and Vite. The original static implementation
+and its assets remain in the repository as migration reference; the active
+website entry point is `src/main.jsx`.
+
+### Requirements
+
+- Node.js 20.19+ or 22.12+
+- npm
+
+### Development
+
+```sh
+npm install
+npm run dev
+```
+
+### Production
+
+```sh
+npm run build
+npm run preview
+```
+
+The production files are written to `dist/`. Deploy that directory to a static
+hosting provider configured for a single-page Vite site. No contact form or
+email-sending backend is configured. The existing GitHub Actions workflow
+generates the profile README's snake graphic; it does not deploy the website.
+
 
 ![Header](assets/img/github-header-banner.png)
 <h1 align="left">Hello World 👋</h1>
